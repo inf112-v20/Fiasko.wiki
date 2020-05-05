@@ -1,0 +1,5 @@
+Det finnes noen begrensinger på grunn av nettverk og flere spillere. Om en aktiv spiller kobles fra, eller serveren avsluttes, vil alle tilkoblede spilleres klienter avsluttes. Dette fordi det virket som en mer korrekt behandling enn å bare fjerne spilleren som koblet seg fra og fortsette spillet med færre spillere. Når en spiller derimot har tapt kan den koble seg fra uten problemer, eller den kan velge å se på de andre som spiller. Om en er host kan en ikke koble seg fra selv om en er død.
+
+Spillere som har koblet seg til serveren, men fortsatt ikke sendt inn navnet sitt, blir automatisk fjernet fra serveren før spillet starter.
+
+Det finnes ingen tidsbegrensing på hvor lang tid serveren venter på et spillernavn, og begrensing i antall spillere er med hensyn på tilkoblinger så det ville være ganske enkelt å utføre et DOS angrep på en server om en koblet til med klienter som ikke sender navn.
