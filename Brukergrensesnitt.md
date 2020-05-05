@@ -18,3 +18,9 @@ Uavhengig om en kjører serveren eller kobler til en server vil en se det samme.
 
 ## Når en runde kjøres
 Spillet vil bytte over til å vise brettet og kjører kort og brettelementer som forventet. Det er en del knapper som kan brukes for å endre visning: Musens rullehjul (og ekvivalent) kan brukes til å zoome inn og ut på brettet. Man kan klikke og dra brettet for å flytte brettet relativt til visningsområdet. R kan brukes for å rotere brettet. Q tilbakestiller posisjonen og rotasjonen av brettet til standard.
+
+## Valg om å fortsette power down
+Når en spiller har vært i power down en runde får den spørsmål om den vil fortsette power down den kommende runden. Spilleren får en skjerm med en knapp. Dersom knappen blir trykket fortsetter spilleren sin power down. Om spilleren istedenfor venter i fem sekunder går spilleren ut av power down.
+
+## Når en spiller vinner
+Når en spiller vinner får alle spillere opp en skjerm som sier hvilken spiller som har vunnet. Etter dette får en bare valg om å avslutte spillet, og om en avslutter avslutter alle andre automatisk.
