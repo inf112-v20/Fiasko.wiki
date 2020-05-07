@@ -22,7 +22,7 @@ Den produserte .jar filen kan alternativt flyttes til en annen mappe og dobbeltk
 
 ## Anskaffelse av en spesifikk release
 ### Byggeprosedyre
-Kjør følgende kode, men bytt ut {TAG} med versjonstaggen du vil hente. For eksempel v0.1-alpha for å se på første release.
+Kjør følgende kode, men bytt ut {TAG} med versjonstaggen du vil hente. For eksempel v0.2-alpha for å se på andre release.
 ```shell script
 git clone https://github.com/inf112-v20/Fiasko.git
 cd Fiasko
@@ -31,7 +31,7 @@ mvn clean install
 ```
 Dette vil også kjøre alle tester i koden.
 ### Kjøreprosedyre
-Kjør følgende kode, men bytt ut {VERSJON} med taggen til releasen utenom v. For tag v0.1-alpha ville {VERSJON} blitt 0.1-alpha.
+Kjør følgende kode, men bytt ut {VERSJON} med taggen til releasen utenom v. For tag v0.2-alpha ville {VERSJON} blitt 0.2-alpha.
 ```shell script
 cd target
 java -jar roborally-{VERSJON}-jar-with-dependencies.jar
